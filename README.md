@@ -28,7 +28,7 @@ Archivos del proyecto
 2. "02-lo-que-no-debe-delegar.md": identifica las responsabilidades que conserva Ana.
 3. "03-prueba-del-asistente.md": describe el procedimiento de prueba.
 4. "04-revision-y-correcciones.md": establece cómo revisar y corregir los resultados.
-
+5. "05-resultados-de-la-prueba.md": presenta los resultados obtenidos al revisar los tres reportes semanales de ventas.
 Conclusión
 
 La inteligencia artificial puede facilitar las tareas repetitivas y ayudar a organizar la información, pero Ana debe conservar el criterio, la supervisión y la responsabilidad sobre el reporte final.
