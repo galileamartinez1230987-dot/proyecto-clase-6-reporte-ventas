@@ -29,3 +29,8 @@ Si se detectan errores, se deben corregir los datos y repetir los cálculos ante
 Resultado final
 
 El reporte debe contener información verificable, cálculos correctos y registros organizados. Ana será responsable de revisar y aprobar la versión definitiva antes de enviarla al Director Comercial.
+Revisión de la prueba realizada
+
+Se compararon los tres reportes originales con los resultados del asistente. Se detectó que Beto incluía una venta cancelada, Carla tenía un folio duplicado y Mauricio reportaba una venta en proceso de cierre.
+
+Se corrigieron las cantidades excluyendo esos registros. El total válido del equipo fue de $169,600, equivalente al 94.22% de la meta.
